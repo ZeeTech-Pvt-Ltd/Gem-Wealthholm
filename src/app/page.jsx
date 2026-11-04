@@ -27,13 +27,14 @@ export default function Home() {
         <div className="container">
           <div className="hero__row">
             <div className="hero__main">
-              <p className="eyebrow">AI market intelligence</p>
+              <p className="eyebrow">AI-powered trading platform</p>
               <h1 className="hero__title">
-                The AI Trading Platform You Can <mark>Count On</mark>
+                Turn Market Data into Daily <mark>Trading Opportunities</mark>
               </h1>
               <p className="hero__subtitle">
-                A straightforward AI trading platform. It studies the markets,
-                highlights opportunities, and leaves the final call to you.
+                Gem Wealthholm&apos;s AI scans crypto, forex, stocks and
+                commodities around the clock, flags the trades that matter,
+                and leaves the final call to you.
               </p>
               <div className="hero__actions">
                 <a href="#join" className="btn btn--ink">
