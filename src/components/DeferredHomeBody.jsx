@@ -8,20 +8,11 @@ import Testimonials from './Testimonials'
 import CtaSection from './CtaSection'
 import Reveal from './Reveal'
 import CountUp from './CountUp'
-import { ArrowRightIcon, ShieldIcon, EyeIcon, SparkIcon, ClockIcon, CheckIcon, CardsIcon } from './Icons'
-import { steps, platformFeatures } from '../data/features'
+import { ArrowRightIcon, ShieldIcon, EyeIcon, SparkIcon, ClockIcon, CheckIcon, CardsIcon, MailIcon } from './Icons'
+import { steps } from '../data/features'
 import { homeFaqItems } from '../data/faq'
 import { marketGroups } from '../data/markets'
 import MarketIcon from './MarketIcons'
-
-const featureIcons = {
-  spark: SparkIcon,
-  eye: EyeIcon,
-  check: CheckIcon,
-  clock: ClockIcon,
-  shield: ShieldIcon,
-  cards: CardsIcon,
-}
 
 // Section 3 - the AI trading tools (strategies, analysis, auto/manual)
 const tradingTools = [
@@ -46,23 +37,58 @@ const tradingTools = [
 const whyTrade = [
   {
     icon: ClockIcon,
-    title: 'Around-the-clock monitoring',
-    text: 'Markets never sleep, and neither does the engine. Fresh signals surface day and night.',
+    title: 'Save hours every day',
+    text: 'The engine does the watching and the number-crunching - you review in minutes, not hours.',
   },
   {
     icon: EyeIcon,
-    title: 'Clear signals in plain language',
-    text: 'No dense charts to decode - every signal comes with a straightforward explanation.',
+    title: 'Built for every experience level',
+    text: 'Plain-language explanations and a clean workspace, whether you are new to trading or seasoned.',
   },
   {
     icon: CheckIcon,
-    title: 'Copy trading with proven strategies',
-    text: 'Follow strategies used by experienced market participants, with a clear log of every move.',
+    title: 'Decisions grounded in data',
+    text: 'Trade ideas are based on price data and patterns - not gut feel or headlines.',
   },
   {
-    icon: ShieldIcon,
-    title: 'Encrypted, secure channels',
-    text: 'Protected data and secure transactions, so you stay focused on the market.',
+    icon: SparkIcon,
+    title: 'Works on any device',
+    text: 'No downloads. Run the platform in any browser on your phone, tablet or laptop.',
+  },
+]
+
+// Section 9 - benefits (homepage-only set, kept distinct from the
+// other sections' cards)
+const homeBenefits = [
+  {
+    icon: SparkIcon,
+    title: 'Fresh ideas every day',
+    text: 'New trade opportunities surface daily across crypto, forex, stocks and commodities.',
+  },
+  {
+    icon: EyeIcon,
+    title: 'One clean dashboard',
+    text: 'Your balance, open trades and results on a single screen - nothing buried in menus.',
+  },
+  {
+    icon: CardsIcon,
+    title: 'Simple deposits and withdrawals',
+    text: 'Deposit from $250 by card or crypto, and withdraw whenever you like.',
+  },
+  {
+    icon: CheckIcon,
+    title: 'No hidden charges',
+    text: 'Opening an account is free, and any costs are shown clearly before you commit.',
+  },
+  {
+    icon: ClockIcon,
+    title: 'Around-the-clock coverage',
+    text: 'The engine keeps watch day and night, so you never miss a market move.',
+  },
+  {
+    icon: MailIcon,
+    title: 'Dedicated support',
+    text: 'Real people, real answers - whenever you need a hand.',
   },
 ]
 
@@ -148,7 +174,7 @@ export default function DeferredHomeBody() {
         bullets={[
           'Real-time scanning of huge volumes of information',
           'Adaptive models that refresh with new data',
-          'Copy trading with proven approaches',
+          'Insights presented in plain language',
         ]}
         image="/images/The AI engine for market insights.webp"
         imageAlt="Gem Wealthholm AI engine dashboard showing live market analysis and trading signals"
@@ -303,8 +329,8 @@ export default function DeferredHomeBody() {
                 },
                 {
                   icon: CheckIcon,
-                  title: 'You stay in control',
-                  text: 'Review each signal and decide what fits your plan. Nothing trades without your settings.',
+                  title: 'Build your routine',
+                  text: 'Review signals when it suits you and trade on your own schedule.',
                 },
               ].map((item) => {
                 const Icon = item.icon
@@ -403,15 +429,15 @@ export default function DeferredHomeBody() {
           </Reveal>
           <Reveal>
             <div className="grid-3">
-              {platformFeatures.map((feature) => {
-                const Icon = featureIcons[feature.icon] || SparkIcon
+              {homeBenefits.map((benefit) => {
+                const Icon = benefit.icon
                 return (
-                  <article className="value-card" key={feature.title}>
+                  <article className="value-card" key={benefit.title}>
                     <span className="value-card__icon">
                       <Icon />
                     </span>
-                    <h3 className="value-card__title">{feature.title}</h3>
-                    <p className="value-card__text">{feature.text}</p>
+                    <h3 className="value-card__title">{benefit.title}</h3>
+                    <p className="value-card__text">{benefit.text}</p>
                   </article>
                 )
               })}

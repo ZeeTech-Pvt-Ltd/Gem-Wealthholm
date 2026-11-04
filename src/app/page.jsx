@@ -10,7 +10,7 @@ const trustItems = [
   { icon: CardsIcon, title: 'Start from $250', text: 'A small, sensible first step' },
   { icon: SparkIcon, title: 'No app needed', text: 'Works in any web browser' },
   { icon: ShieldIcon, title: 'Bank-level encryption', text: 'Your details stay protected' },
-  { icon: ClockIcon, title: 'Dedicated support team', text: 'Real help when you need it' },
+  { icon: ClockIcon, title: 'Fast, simple sign-up', text: 'Takes under 2 minutes' },
 ]
 
 export const metadata = buildMetadata('/')
