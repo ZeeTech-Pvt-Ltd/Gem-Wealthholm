@@ -100,7 +100,7 @@ export const guides = [
       {
         heading: 'Step 2 - Make your first deposit',
         body: [
-          'Deposits start from 347 A$ and can be made by card or crypto. Details of accepted methods and processing times are shown inside the platform before you commit.',
+          'Deposits start from $250 and can be made by card or crypto. Details of accepted methods and processing times are shown inside the platform before you commit.',
         ],
       },
       {
@@ -129,7 +129,7 @@ export const guides = [
       {
         heading: 'Minimum deposit',
         body: [
-          'The minimum deposit on Gem Wealthholm starts from 347 A$. This gives you access to the platform’s tools, signals and copy-trading options.',
+          'The minimum deposit on Gem Wealthholm starts from $250. This gives you access to the platform’s tools, signals and copy-trading options.',
         ],
       },
       {

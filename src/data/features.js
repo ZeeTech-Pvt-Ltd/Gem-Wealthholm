@@ -61,7 +61,7 @@ export const steps = [
   {
     step: '02',
     title: 'Make a Deposit',
-    text: 'From 347 A$ via card or crypto.',
+    text: 'From $250 via card or crypto.',
   },
   {
     step: '03',
@@ -85,7 +85,7 @@ export const stepsDetailed = [
   {
     step: '02',
     title: 'Make a deposit',
-    text: 'Deposits start from 347 A$ and can be made by card or crypto. Accepted methods and processing times are shown clearly before you commit.',
+    text: 'Deposits start from $250 and can be made by card or crypto. Accepted methods and processing times are shown clearly before you commit.',
   },
   {
     step: '03',

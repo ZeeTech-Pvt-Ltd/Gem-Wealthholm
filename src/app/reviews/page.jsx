@@ -23,7 +23,7 @@ export default function Reviews() {
             What members say about <mark>Gem Wealthholm</mark>
           </h1>
           <p className="page-hero__text">
-            Feedback from members across Australia - in their own words.
+            Feedback from members around the world - in their own words.
           </p>
         </div>
       </section>

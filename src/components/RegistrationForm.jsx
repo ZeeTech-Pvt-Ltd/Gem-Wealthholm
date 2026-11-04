@@ -148,7 +148,7 @@ export default function RegistrationForm({
             name="phone"
             required
             autoComplete="tel"
-            placeholder="0412 345 678"
+            placeholder="07123 456789"
             apiRef={phoneApiRef}
             invalid={!!phoneError}
             onInput={() => phoneError && setPhoneError(null)}

@@ -88,7 +88,7 @@ const sections = [
   {
     heading: 'Governing Law',
     body: [
-      'These Terms are governed by the laws of Australia. Any dispute arising out of or in connection with these Terms shall be subject to the exclusive jurisdiction of the courts of New South Wales, Australia.',
+      'These Terms are governed by the laws of the jurisdiction in which Gem Wealthholm is registered. Any dispute arising out of or in connection with these Terms shall be subject to the exclusive jurisdiction of the courts of that jurisdiction.',
     ],
   },
 ]

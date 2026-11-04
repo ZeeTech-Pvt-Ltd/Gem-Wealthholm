@@ -25,12 +25,12 @@ export const marketGroups = [
   },
   {
     name: 'Forex',
-    text: 'Follow major pairs like AUD/USD and EUR/USD. Signals are timed with the Sydney, London and New York sessions in mind.',
+    text: 'Follow major pairs like EUR/USD and GBP/USD. Signals are timed with the London, New York and Asian sessions in mind.',
     symbols: ['EUR/USD', 'GBP/USD'],
   },
   {
     name: 'Stocks',
-    text: 'Keep an eye on big names from Australia and overseas, including ASX-listed companies. The AI flags trend changes and unusual volume.',
+    text: 'Keep an eye on big names from around the world. The AI flags trend changes and unusual volume as they happen.',
     symbols: ['SPX', 'NDX'],
   },
   {

@@ -25,12 +25,12 @@ const spaceMono = Space_Mono({
 
 export const metadata = {
   metadataBase: new URL('https://gemwealth-holm.com'),
-  title: { default: 'Gem Wealthholm | AI Trading Platform in Australia' },
+  title: { default: 'Gem Wealthholm | AI Trading Platform & Insights' },
   description:
-    'Gem Wealthholm is a browser-based AI trading platform for Australians. Trade crypto, forex, stocks and commodities with AI insights.',
+    'Gem Wealthholm is a browser-based AI trading platform. Trade crypto, forex, stocks and commodities with AI market insights and copy trading.',
   keywords: [
     'Gem Wealthholm',
-    'AI trading platform Australia',
+    'AI trading platform',
     'AI market insights',
     'trading signals',
     'copy trading',
@@ -46,16 +46,16 @@ export const metadata = {
     siteName: 'Gem Wealthholm',
     locale: 'en_US',
     url: '/',
-    title: 'Gem Wealthholm | AI Trading Platform in Australia',
+    title: 'Gem Wealthholm | AI Trading Platform & Insights',
     description:
-      'Gem Wealthholm is a browser-based AI trading platform for Australians. Trade crypto, forex, stocks and commodities with AI insights.',
+      'Gem Wealthholm is a browser-based AI trading platform. Trade crypto, forex, stocks and commodities with AI market insights and copy trading.',
     images: [{ url: '/og-image.png', width: 1200, height: 630 }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Gem Wealthholm | AI Trading Platform in Australia',
+    title: 'Gem Wealthholm | AI Trading Platform & Insights',
     description:
-      'Gem Wealthholm is a browser-based AI trading platform for Australians. Trade crypto, forex, stocks and commodities with AI insights.',
+      'Gem Wealthholm is a browser-based AI trading platform. Trade crypto, forex, stocks and commodities with AI market insights and copy trading.',
     images: ['/og-image.png'],
   },
 }

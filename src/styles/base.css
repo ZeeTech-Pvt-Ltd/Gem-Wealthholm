@@ -113,13 +113,11 @@ main > section:not(.hero):not(.page-hero) {
   text-align: center;
 }
 
-/* The signature lime highlighter mark */
+/* Mark renders as plain text - no highlighter fill */
 mark {
-  background: linear-gradient(180deg, transparent 12%, var(--lime) 12%, var(--lime) 88%, transparent 88%);
-  color: var(--ink);
-  padding: 0 0.12em;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
+  background: none;
+  color: inherit;
+  padding: 0;
 }
 
 .small-title {

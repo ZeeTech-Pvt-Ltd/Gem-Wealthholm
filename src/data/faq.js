@@ -51,18 +51,18 @@ export const faqItems = [
   },
 ]
 
-// Homepage FAQ set - Australia-focused questions for the landing
-// page (the /faqs page keeps the full faqItems list above).
+// Homepage FAQ set - the landing page's most-asked questions
+// (the /faqs page keeps the full faqItems list above).
 export const homeFaqItems = [
   {
-    question: 'Is Gem Wealthholm available in Australia?',
+    question: 'Who can use Gem Wealthholm?',
     answer:
-      'Yes. Gem Wealthholm is built for Australian users and works in every state and territory, with support on Australian business hours.',
+      'Gem Wealthholm is available worldwide. You can sign up from anywhere and use the platform in any modern web browser.',
   },
   {
     question: 'What is the minimum deposit?',
     answer:
-      'You can start from 347 A$. Details of accepted payment methods and processing times are shown inside the platform before you commit.',
+      'You can start from $250. Details of accepted payment methods and processing times are shown inside the platform before you commit.',
   },
   {
     question: 'Is there a Gem Wealthholm app?',

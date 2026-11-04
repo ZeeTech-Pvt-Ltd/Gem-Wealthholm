@@ -48,7 +48,7 @@ export default function Footer() {
               </li>
               <li>
                 <PinIcon />
-                Sydney, NSW, Australia
+                Serving traders worldwide
               </li>
             </ul>
           </div>

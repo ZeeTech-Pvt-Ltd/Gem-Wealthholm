@@ -9,8 +9,8 @@ import { useEffect, useRef } from 'react'
  * fallback) so it never extends the critical request chain, and the
  * heavy validation utils.js is NOT loaded: the two helpers we need
  * (full number + basic validity) are computed from the country data
- * that ships inside the main library. Australia (+61) is the default
- * country for this Australia-focused platform.
+ * that ships inside the main library. The United Kingdom (+44) is
+ * the default country for this global platform.
  */
 export default function PhoneField({ id, name, required, placeholder, autoComplete, apiRef, invalid = false, onInput }) {
   const inputRef = useRef(null)
@@ -49,8 +49,8 @@ export default function PhoneField({ id, name, required, placeholder, autoComple
         const intlTelInput = mod.default || mod
         itiInstance = intlTelInput(input, {
           separateDialCode: true,
-          preferredCountries: ['au', 'gb', 'us'],
-          initialCountry: 'au',
+          preferredCountries: ['gb', 'us', 'ca'],
+          initialCountry: 'gb',
           // Placeholder follows the selected country's format
           autoPlaceholder: 'aggressive',
         })

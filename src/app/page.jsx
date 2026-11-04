@@ -7,10 +7,10 @@ import { buildMetadata } from '../lib/seo'
 import { CardsIcon, SparkIcon, ShieldIcon, ClockIcon } from '../components/Icons'
 
 const trustItems = [
-  { icon: CardsIcon, title: 'Start from 347 A$', text: 'A small, sensible first step' },
+  { icon: CardsIcon, title: 'Start from $250', text: 'A small, sensible first step' },
   { icon: SparkIcon, title: 'No app needed', text: 'Works in any web browser' },
   { icon: ShieldIcon, title: 'Bank-level encryption', text: 'Your details stay protected' },
-  { icon: ClockIcon, title: 'Support on Aussie hours', text: 'Real help when you need it' },
+  { icon: ClockIcon, title: 'Dedicated support team', text: 'Real help when you need it' },
 ]
 
 export const metadata = buildMetadata('/')
@@ -27,14 +27,13 @@ export default function Home() {
         <div className="container">
           <div className="hero__row">
             <div className="hero__main">
-              <p className="eyebrow">Made for Australia</p>
+              <p className="eyebrow">AI market intelligence</p>
               <h1 className="hero__title">
-                The AI Trading Platform Australia Can <mark>Count On</mark>
+                The AI Trading Platform You Can <mark>Count On</mark>
               </h1>
               <p className="hero__subtitle">
-                A straightforward AI trading platform for Australians. It
-                studies the markets, highlights opportunities, and leaves the
-                final call to you.
+                A straightforward AI trading platform. It studies the markets,
+                highlights opportunities, and leaves the final call to you.
               </p>
               <div className="hero__actions">
                 <a href="#join" className="btn btn--ink">

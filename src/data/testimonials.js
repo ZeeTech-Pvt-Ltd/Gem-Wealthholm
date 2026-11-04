@@ -10,7 +10,7 @@ export const ratingSummary = {
 export const testimonials = [
   {
     name: 'James T.',
-    location: 'Perth, AU',
+    location: 'London, UK',
     rating: 5,
     date: '2 weeks ago',
     image: '/images/avatars/james.jpg',
@@ -19,7 +19,7 @@ export const testimonials = [
   },
   {
     name: 'Priya S.',
-    location: 'Sydney, AU',
+    location: 'Singapore, SG',
     rating: 5,
     date: '3 weeks ago',
     image: '/images/avatars/priya.jpg',
@@ -28,7 +28,7 @@ export const testimonials = [
   },
   {
     name: 'Daniel O.',
-    location: 'Brisbane, AU',
+    location: 'New York, US',
     rating: 4,
     date: '1 month ago',
     image: '/images/avatars/daniel.jpg',
@@ -37,7 +37,7 @@ export const testimonials = [
   },
   {
     name: 'Hannah W.',
-    location: 'Melbourne, AU',
+    location: 'Toronto, CA',
     rating: 5,
     date: '1 month ago',
     image: '/images/avatars/hannah.jpg',
@@ -46,7 +46,7 @@ export const testimonials = [
   },
   {
     name: 'Marcus R.',
-    location: 'Adelaide, AU',
+    location: 'Berlin, DE',
     rating: 5,
     date: '1 month ago',
     image: '/images/avatars/marcus.jpg',
@@ -55,7 +55,7 @@ export const testimonials = [
   },
   {
     name: 'Elena K.',
-    location: 'Gold Coast, AU',
+    location: 'Dubai, AE',
     rating: 4,
     date: '2 months ago',
     image: '/images/avatars/elena.jpg',
@@ -64,7 +64,7 @@ export const testimonials = [
   },
   {
     name: 'Tom B.',
-    location: 'Canberra, AU',
+    location: 'Auckland, NZ',
     rating: 5,
     date: '2 months ago',
     image: '/images/avatars/tom.jpg',
@@ -73,7 +73,7 @@ export const testimonials = [
   },
   {
     name: 'Aisha M.',
-    location: 'Darwin, AU',
+    location: 'Dublin, IE',
     rating: 5,
     date: '3 months ago',
     image: '/images/avatars/aisha.jpg',

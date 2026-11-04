@@ -8,7 +8,7 @@ import Testimonials from './Testimonials'
 import CtaSection from './CtaSection'
 import Reveal from './Reveal'
 import CountUp from './CountUp'
-import { ArrowRightIcon, ShieldIcon, EyeIcon, SparkIcon, ClockIcon, CheckIcon, CardsIcon, PinIcon } from './Icons'
+import { ArrowRightIcon, ShieldIcon, EyeIcon, SparkIcon, ClockIcon, CheckIcon, CardsIcon } from './Icons'
 import { steps, platformFeatures } from '../data/features'
 import { homeFaqItems } from '../data/faq'
 import { marketGroups } from '../data/markets'
@@ -23,26 +23,46 @@ const featureIcons = {
   cards: CardsIcon,
 }
 
-const whyAustralia = [
-  {
-    icon: ClockIcon,
-    title: 'Aussie time zones',
-    text: 'Alerts and support fit your day, from Perth to Brisbane.',
-  },
-  {
-    icon: CardsIcon,
-    title: 'AUD-friendly',
-    text: 'See your account in Australian dollars and fund it with ease.',
-  },
-  {
-    icon: PinIcon,
-    title: 'Local focus',
-    text: 'Market coverage includes ASX-listed names and AUD currency pairs.',
-  },
+// Section 3 - the AI trading tools (strategies, analysis, auto/manual)
+const tradingTools = [
   {
     icon: SparkIcon,
-    title: 'Plain English',
-    text: 'No heavy jargon. Every signal is easy to understand.',
+    title: 'AI Trading Strategies',
+    text: 'The engine applies adaptive, data-driven strategies across crypto, forex, stocks and commodities - refreshing them as markets change.',
+  },
+  {
+    icon: EyeIcon,
+    title: 'AI Trading Analysis',
+    text: 'Round-the-clock analysis of price movements, trends and volume turns dense market data into clear, actionable insights.',
+  },
+  {
+    icon: ClockIcon,
+    title: 'Auto and Manual Trading',
+    text: 'Go hands-free with copy trading, or trade manually with clear signals. You choose the pace and the style that suits you.',
+  },
+]
+
+// Section 8 - why traders choose Gem Wealthholm
+const whyTrade = [
+  {
+    icon: ClockIcon,
+    title: 'Around-the-clock monitoring',
+    text: 'Markets never sleep, and neither does the engine. Fresh signals surface day and night.',
+  },
+  {
+    icon: EyeIcon,
+    title: 'Clear signals in plain language',
+    text: 'No dense charts to decode - every signal comes with a straightforward explanation.',
+  },
+  {
+    icon: CheckIcon,
+    title: 'Copy trading with proven strategies',
+    text: 'Follow strategies used by experienced market participants, with a clear log of every move.',
+  },
+  {
+    icon: ShieldIcon,
+    title: 'Encrypted, secure channels',
+    text: 'Protected data and secure transactions, so you stay focused on the market.',
   },
 ]
 
@@ -111,7 +131,7 @@ export default function DeferredHomeBody() {
         </div>
       </section>
 
-      {/* 01 - What is Gem Wealthholm */}
+      {/* 2 - What is Gem Wealthholm */}
       <FeatureSection
         paper
         eyebrow="What is Gem Wealthholm"
@@ -120,10 +140,10 @@ export default function DeferredHomeBody() {
             What Is <mark>Gem Wealthholm?</mark>
           </>
         }
-        intro="Gem Wealthholm is an online trading platform built for people in Australia."
+        intro="Gem Wealthholm is an online trading platform built for traders everywhere."
         paragraphs={[
           'It uses artificial intelligence to scan crypto, forex, stock and commodity markets, then shows you trade ideas based on real price data. You choose what to act on.',
-          'There is no app to download, and you can open an account from 347 A$. The platform keeps watch around the clock and presents every insight in plain language.',
+          'There is no app to download, and you can open an account from $250. The platform keeps watch around the clock and presents every insight in plain language.',
         ]}
         bullets={[
           'Real-time scanning of huge volumes of information',
@@ -134,7 +154,43 @@ export default function DeferredHomeBody() {
         imageAlt="Gem Wealthholm AI engine dashboard showing live market analysis and trading signals"
       />
 
-      {/* 02 - How it works */}
+      {/* 3 - AI trading tools */}
+      <section className="section section--rule">
+        <div className="container">
+          <Reveal>
+            <div className="section-head">
+              <div>
+                <p className="eyebrow">AI Trading Tools</p>
+                <h2 className="title">
+                  Gem Wealthholm <mark>AI Trading Tools</mark>
+                </h2>
+              </div>
+              <p className="section-intro">
+                Three tools that work together to keep you informed and in
+                control.
+              </p>
+            </div>
+          </Reveal>
+          <Reveal>
+            <div className="grid-3">
+              {tradingTools.map((tool) => {
+                const Icon = tool.icon
+                return (
+                  <article className="value-card" key={tool.title}>
+                    <span className="value-card__icon">
+                      <Icon />
+                    </span>
+                    <h3 className="value-card__title">{tool.title}</h3>
+                    <p className="value-card__text">{tool.text}</p>
+                  </article>
+                )
+              })}
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* 4 - Get started */}
       <section className="section section--rule">
         <div className="container">
           <Reveal>
@@ -174,7 +230,7 @@ export default function DeferredHomeBody() {
         </div>
       </section>
 
-      {/* 03 - Markets */}
+      {/* 5 - Markets */}
       <section className="section section--rule">
         <div className="container">
           <Reveal>
@@ -213,15 +269,130 @@ export default function DeferredHomeBody() {
         </div>
       </section>
 
-      {/* 04 - Key features */}
+      {/* 6 - Build daily profit */}
       <section className="section section--rule section--paper">
         <div className="container">
           <Reveal>
             <div className="section-head">
               <div>
-                <p className="eyebrow">Features</p>
+                <p className="eyebrow">Daily opportunities</p>
                 <h2 className="title">
-                  Tools That Make Trading <mark>Easier</mark>
+                  Build Daily Profit with Gem Wealthholm{' '}
+                  <mark>Crypto Trading Platform</mark>
+                </h2>
+              </div>
+              <p className="section-intro">
+                The platform scans crypto markets around the clock and
+                surfaces opportunities as they appear - so you can build your
+                routine around fresh daily signals.
+              </p>
+            </div>
+          </Reveal>
+          <Reveal>
+            <div className="grid-3">
+              {[
+                {
+                  icon: ClockIcon,
+                  title: 'Daily market scans',
+                  text: 'The engine reviews price movements every minute, day and night.',
+                },
+                {
+                  icon: EyeIcon,
+                  title: 'Signals with clear reasoning',
+                  text: 'Every idea comes with the data behind it - never a blind guess.',
+                },
+                {
+                  icon: CheckIcon,
+                  title: 'You stay in control',
+                  text: 'Review each signal and decide what fits your plan. Nothing trades without your settings.',
+                },
+              ].map((item) => {
+                const Icon = item.icon
+                return (
+                  <article className="value-card" key={item.title}>
+                    <span className="value-card__icon">
+                      <Icon />
+                    </span>
+                    <h3 className="value-card__title">{item.title}</h3>
+                    <p className="value-card__text">{item.text}</p>
+                  </article>
+                )
+              })}
+            </div>
+          </Reveal>
+          <Reveal>
+            <div className="profit__actions profit__actions--center">
+              <a href="#join" className="btn btn--ink">
+                Start Trading Today
+                <ArrowRightIcon />
+              </a>
+            </div>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* 7 - Join Gem Wealthholm Trading */}
+      <CtaSection
+        eyebrow="Join now"
+        title={
+          <>
+            Join <mark>Gem Wealthholm</mark> Trading
+          </>
+        }
+        text="Opening an account is free and takes a couple of minutes. From there, the platform does the heavy lifting."
+        ghostWord="JOIN"
+      />
+
+      {/* 8 - Why trade with Gem Wealthholm */}
+      <section className="section section--rule">
+        <div className="container">
+          <Reveal>
+            <div className="section-head">
+              <div>
+                <p className="eyebrow">Why Gem Wealthholm</p>
+                <h2 className="title">
+                  Why Trade with <mark>Gem Wealthholm?</mark>
+                </h2>
+              </div>
+              <p className="section-intro">
+                A platform built for clarity - whatever your experience level.
+              </p>
+            </div>
+          </Reveal>
+          <Reveal>
+            <div className="grid-4">
+              {whyTrade.map((item) => {
+                const Icon = item.icon
+                return (
+                  <article className="value-card" key={item.title}>
+                    <span className="value-card__icon">
+                      <Icon />
+                    </span>
+                    <h3 className="value-card__title">{item.title}</h3>
+                    <p className="value-card__text">{item.text}</p>
+                  </article>
+                )
+              })}
+            </div>
+          </Reveal>
+          <Reveal>
+            <p className="section-note">
+              That is why traders around the world choose Gem Wealthholm - a
+              platform built for clarity, not complexity.
+            </p>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* 9 - Benefits of Gem Wealthholm */}
+      <section className="section section--rule section--paper">
+        <div className="container">
+          <Reveal>
+            <div className="section-head">
+              <div>
+                <p className="eyebrow">Benefits</p>
+                <h2 className="title">
+                  Benefits of <mark>Gem Wealthholm</mark>
                 </h2>
               </div>
               <p className="section-intro">
@@ -249,49 +420,7 @@ export default function DeferredHomeBody() {
         </div>
       </section>
 
-      {/* 05 - Why Australians choose Gem Wealthholm */}
-      <section className="section section--rule">
-        <div className="container">
-          <Reveal>
-            <div className="section-head">
-              <div>
-                <p className="eyebrow">Why Australians</p>
-                <h2 className="title">
-                  Built Around How <mark>Australians Trade</mark>
-                </h2>
-              </div>
-              <p className="section-intro">
-                Most trading tools are made for US or European hours. Gem
-                Wealthholm is set up for life in Australia.
-              </p>
-            </div>
-          </Reveal>
-          <Reveal>
-            <div className="grid-4">
-              {whyAustralia.map((item) => {
-                const Icon = item.icon
-                return (
-                  <article className="value-card" key={item.title}>
-                    <span className="value-card__icon">
-                      <Icon />
-                    </span>
-                    <h3 className="value-card__title">{item.title}</h3>
-                    <p className="value-card__text">{item.text}</p>
-                  </article>
-                )
-              })}
-            </div>
-          </Reveal>
-          <Reveal>
-            <p className="section-note">
-              That is why more people are looking for an AI trading platform
-              Australia can relate to - not one built for somewhere else.
-            </p>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* 06 - AI vs manual trading */}
+      {/* AI vs manual trading */}
       <section className="section section--rule">
         <div className="container">
           <Reveal>
@@ -327,7 +456,7 @@ export default function DeferredHomeBody() {
         </div>
       </section>
 
-      {/* 07 - Is Gem Wealthholm safe */}
+      {/* Is Gem Wealthholm safe */}
       <FeatureSection
         eyebrow="Safety"
         title={
@@ -351,7 +480,7 @@ export default function DeferredHomeBody() {
         cta={{ to: '#join', label: 'Open My Free Account' }}
       />
 
-      {/* 08 - Voices */}
+      {/* Voices */}
       <section className="section section--rule">
         <div className="container">
           <Reveal>
@@ -380,7 +509,7 @@ export default function DeferredHomeBody() {
         </div>
       </section>
 
-      {/* 09 - FAQ */}
+      {/* FAQ */}
       <section className="section section--rule section--paper">
         <div className="container">
           <Reveal>
@@ -392,7 +521,7 @@ export default function DeferredHomeBody() {
                 </h2>
               </div>
               <p className="section-intro">
-                Quick answers to the questions Australians ask most often.
+                Quick answers to the questions we hear most often.
               </p>
             </div>
           </Reveal>
@@ -412,8 +541,7 @@ export default function DeferredHomeBody() {
         center
         title={
           <>
-            Ready to Try a Smarter AI Trading Platform in{' '}
-            <mark>Australia</mark>?
+            Ready to Try a <mark>Smarter</mark> AI Trading Platform?
           </>
         }
         text="Join Gem Wealthholm today. Sign up for free and let AI do the heavy market research for you."

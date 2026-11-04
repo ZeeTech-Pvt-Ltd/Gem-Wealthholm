@@ -14,13 +14,13 @@ const contactCards = [
   },
   {
     icon: PinIcon,
-    title: 'Office',
-    text: 'Sydney, NSW, Australia',
+    title: 'Coverage',
+    text: 'Serving traders worldwide',
   },
   {
     icon: ClockIcon,
     title: 'Support hours',
-    text: 'Monday - Friday, 9:00 - 18:00 AEST',
+    text: 'Monday - Friday, 9:00 - 18:00',
   },
 ]
 

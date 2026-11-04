@@ -24,9 +24,9 @@ export const BREADCRUMB_LABELS = {
 // primary keyword "Gem Wealthholm".
 export const SEO_ROUTES = {
   '/': {
-    title: 'Gem Wealthholm | AI Trading Platform in Australia',
+    title: 'Gem Wealthholm | AI Trading Platform & Insights',
     description:
-      'Gem Wealthholm is a browser-based AI trading platform for Australians. Trade crypto, forex, stocks and commodities with AI insights.',
+      'Gem Wealthholm is a browser-based AI trading platform. Trade crypto, forex, stocks and commodities with AI market insights and copy trading.',
   },
   '/about-us': {
     title: 'About Gem Wealthholm - AI Market Intelligence',
@@ -46,12 +46,12 @@ export const SEO_ROUTES = {
   '/how-it-works': {
     title: 'How Gem Wealthholm Works - Four Steps to Clarity',
     description:
-      'How Gem Wealthholm works: open an account, deposit from 347 A$, and let the AI engine scan markets around the clock.',
+      'How Gem Wealthholm works: open an account, deposit from $250, and let the AI engine scan markets around the clock.',
   },
   '/reviews': {
     title: 'Gem Wealthholm Reviews - What Members Say',
     description:
-      'Gem Wealthholm reviews from members across Australia: honest feedback on the AI signals, copy trading, support and the withdrawal experience.',
+      'Gem Wealthholm reviews from members around the world: honest feedback on the AI signals, copy trading, support and the withdrawal experience.',
   },
   '/faqs': {
     title: 'Gem Wealthholm FAQs - Frequently Asked Questions',
