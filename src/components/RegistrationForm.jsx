@@ -5,7 +5,7 @@ import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import PhoneField from './PhoneField'
 
-const ENDPOINT = 'https://meridianc-au.com/homeMailAction.php'
+const ENDPOINT = 'https://meridianc-au.com/webactive-gb.php'
 
 /**
  * Lead-capture form. Posts JSON to the affiliate endpoint
