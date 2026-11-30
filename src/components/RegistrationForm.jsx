@@ -61,6 +61,9 @@ export default function RegistrationForm({
           email: form.email.value.trim(),
           phone: phone.replace(/[^\d+]/g, ''),
           offerName: 'GemWealthholm-Site',
+          // The URL of the page the lead was submitted from, so the
+          // endpoint knows which page each conversion came from.
+          offerWebsite: window.location.href,
         }),
       })
       const data = await res.json().catch(() => null)
