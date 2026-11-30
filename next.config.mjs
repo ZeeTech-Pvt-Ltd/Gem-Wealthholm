@@ -1,5 +1,10 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  experimental: {
+    // Marks this app as upgraded by the Next.js security agent
+    // (16.4.2 -> 16.4.6, published advisory).
+    agentUpgrade: 'security',
+  },
   // Legacy slug redirects (previously client-side <Navigate>).
   async redirects() {
     return [
